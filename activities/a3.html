@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>رحلة في صلاتي</title>
+<meta name="claude:search" content="نشاط تفاعلي عن أركان الصلاة للصف الثالث: بطاقات تُقلب، أسئلة اختيار، ترتيب الحركات، تمييز القولي والفعلي، واكتشاف الخطأ وتصحيحه، مع نتيجة نهائية.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@600;800&family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet">
+<style>:root{color-scheme:light;--g:#355C4D;--g2:#A9C5B1;--cr:#F5ECDD;--sand:#D5B99C;--mint:#E2E8D9;--paper:#fffcf5;--br:#7a5c3e;--ok:#2f8a57;--bad:#c25b45;--ink:#1f2a25}
+:root[data-theme=dark]{color-scheme:light}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%}
+body{background:var(--cr);color:var(--ink);font:18px/1.6 "Tajawal","Noto Naskh Arabic","Segoe UI",Tahoma,sans-serif;overflow-x:clip;direction:rtl}
+body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23D5B99C' stroke-opacity='.35' stroke-width='1.2'%3E%3Cpath d='M40 6l10 24 24 10-24 10-10 24-10-24-24-10 24-10z'/%3E%3Ccircle cx='40' cy='40' r='7'/%3E%3C/g%3E%3C/svg%3E")}
+h1,h2,h3{font-family:"Baloo Bhaijaan 2","Tajawal",sans-serif;line-height:1.15;margin:0}
+button{font:inherit;cursor:pointer;border:0;border-radius:18px;min-height:48px;padding:10px 22px;touch-action:manipulation}
+button:focus-visible,.card:focus-visible,.bin:focus-visible{outline:4px solid #e0a43a;outline-offset:3px}
+.btn{background:var(--g);color:#fff;font-weight:800;font-size:20px;box-shadow:0 5px 0 #24433a}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #24433a}
+.btn.alt{background:var(--paper);color:var(--g);box-shadow:0 5px 0 var(--sand);border:2px solid var(--sand)}
+.btn[disabled]{opacity:.45;cursor:default}
+#app{max-width:1040px;margin:0 auto;min-height:100%;display:flex;flex-direction:column;padding:12px 14px 24px}
+.top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--g);color:#fff;border-radius:20px;padding:8px 12px;margin-bottom:12px}
+.top b{font-family:"Baloo Bhaijaan 2",sans-serif;font-size:20px;flex:1}
+.chip{background:rgba(255,255,255,.16);border-radius:99px;padding:4px 12px;font-size:15px;white-space:nowrap}
+.ib{background:rgba(255,255,255,.16);color:#fff;min-height:44px;min-width:44px;padding:6px 10px;border-radius:14px;display:inline-flex;align-items:center;gap:6px;font-size:15px}
+.ib svg{width:22px;height:22px}
+.bar{height:12px;background:var(--mint);border-radius:9px;overflow:hidden;margin:0 2px 14px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#8fb79c,var(--g));border-radius:9px;transition:width .4s}
+.panel{background:var(--paper);border:2px solid var(--g2);border-radius:26px;padding:18px;box-shadow:0 8px 24px rgba(53,92,77,.12)}
+.splash{flex:1;display:grid;place-items:center;text-align:center}
+.splash .panel{max-width:620px;width:100%;padding:28px 20px;position:relative;overflow:hidden}
+.splash h1{font-size:clamp(36px,8vw,58px);color:var(--g)}
+.lesson{display:inline-block;background:var(--sand);color:#3c2b1b;border-radius:99px;padding:4px 16px;font-weight:700;margin:6px 0 14px}
+.diya{width:150px;height:auto;display:block;margin:0 auto}
+.diya.sm{width:84px;margin:0}
+.bob{animation:bob 2.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px) rotate(-2deg)}}
+.steps{list-style:none;padding:0;margin:12px 0 18px;display:grid;gap:10px;text-align:start}
+.steps li{background:var(--mint);border-radius:16px;padding:10px 14px;display:flex;gap:10px;align-items:flex-start}
+.steps li span{flex:none;width:32px;height:32px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;font-weight:800}
+.row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;align-items:center}
+.say{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.bubble{background:#fff;border:2px solid var(--g2);border-radius:20px 20px 20px 6px;padding:10px 14px;font-weight:700;color:var(--g);flex:1}
+.qtext{font-size:22px;font-weight:800;color:var(--ink);margin:4px 0 14px}
+.opts{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.opt{background:#fff;color:var(--ink);border:3px solid var(--g2);text-align:start;font-weight:700;font-size:19px;box-shadow:0 4px 0 var(--g2);display:flex;gap:10px;align-items:center}
+.opt:hover{border-color:var(--g)}
+.opt.ok{border-color:var(--ok);background:#e5f4ea;box-shadow:0 4px 0 var(--ok)}
+.opt.no{border-color:var(--bad);background:#fbe9e4;box-shadow:0 4px 0 var(--bad)}
+.opt .k{flex:none;width:34px;height:34px;border-radius:12px;background:var(--mint);display:grid;place-items:center;color:var(--g);font-weight:900}
+.fb{position:fixed;inset:auto 0 0 0;z-index:30;display:flex;justify-content:center;padding:12px;animation:up .3s ease}
+@keyframes up{from{transform:translateY(100%)}}
+.fb .panel{max-width:760px;width:100%;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.fb.good .panel{border-color:var(--ok);background:#effaf2}
+.fb.bad .panel{border-color:var(--bad);background:#fff5f1}
+.fb h3{font-size:24px}.fb.good h3{color:var(--ok)}.fb.bad h3{color:var(--bad)}
+.fb p{margin:4px 0 0}
+.fb .t{flex:1 1 260px}
+.end{flex:1;display:grid;place-items:center;text-align:center}
+.end .panel{max-width:640px;width:100%;padding:26px 18px}
+.stars{display:flex;justify-content:center;gap:8px;margin:8px 0}
+.stars svg{width:54px;height:54px}
+.big{font-size:42px;font-weight:900;color:var(--g);font-family:"Baloo Bhaijaan 2",sans-serif}
+.note{font-size:14px;color:#5b6a62;margin-top:10px}
+.verse{font-family:"Amiri","Noto Naskh Arabic",serif;font-size:24px;line-height:2;color:var(--g);background:var(--mint);border-radius:16px;padding:10px 14px;margin:10px 0}
+.shake{animation:sh .4s}
+@keyframes sh{25%{transform:translateX(6px)}75%{transform:translateX(-6px)}}
+.pop{animation:pp .35s}
+@keyframes pp{50%{transform:scale(1.08)}}
+.stagehead{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.stagehead h2{font-size:26px;color:var(--g)}
+.tag{background:var(--sand);color:#3c2b1b;border-radius:99px;padding:2px 12px;font-size:14px;font-weight:700}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.pool{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;min-height:60px;padding:10px;background:var(--mint);border-radius:20px;margin-bottom:12px}
+.card{background:#fff;color:var(--ink);border:3px solid var(--g2);border-radius:18px;padding:8px 14px;min-height:52px;display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:18px;box-shadow:0 4px 0 var(--g2);cursor:grab;user-select:none;touch-action:none}
+.card svg{width:40px;height:40px;flex:none}
+.card.sel{border-color:#e0a43a;box-shadow:0 4px 0 #e0a43a;transform:translateY(-3px)}
+.card.drag{position:fixed;z-index:50;pointer-events:none;transform:rotate(-3deg) scale(1.05);box-shadow:0 14px 26px rgba(0,0,0,.2)}
+.card.good{border-color:var(--ok);box-shadow:0 3px 0 var(--ok);cursor:default}
+.card.fixed{border-color:#e0a43a;border-style:dashed;box-shadow:none;cursor:default}
+.bins{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.bin{background:var(--paper);border:3px dashed var(--g2);border-radius:22px;min-height:150px;padding:10px;transition:background .2s,border-color .2s}
+.bin.hov{background:#eef6ef;border-color:var(--g);border-style:solid}
+.bh{display:flex;align-items:center;gap:8px;font-family:"Baloo Bhaijaan 2",sans-serif;font-size:22px;color:var(--g);margin-bottom:8px}
+.bh svg{width:46px;height:46px;flex:none}
+.bz{display:flex;flex-wrap:wrap;gap:8px}
+.bz .card{font-size:16px;min-height:44px;padding:6px 10px}.bz .card svg{width:28px;height:28px}
+.match{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:12px}
+.mc{display:grid;gap:10px;align-content:start}
+.mi{background:#fff;color:var(--ink);border:3px solid var(--g2);box-shadow:0 4px 0 var(--g2);font-weight:800;text-align:start;font-size:18px}
+.mi.l{font-family:"Amiri","Noto Naskh Arabic",serif;font-size:22px;color:var(--g);text-align:center}
+.mi.sel{border-color:#e0a43a;box-shadow:0 4px 0 #e0a43a}
+.mi.done{border-color:var(--ok);background:#e5f4ea;box-shadow:none;cursor:default;opacity:.95}
+.mi.no{border-color:var(--bad);background:#fbe9e4}
+.pin{display:block;font-size:14px;color:var(--ok)}
+.slots{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr))}
+.slots li{min-height:60px;border:3px dashed var(--g2);border-radius:18px;display:flex;align-items:center;gap:8px;padding:6px;background:var(--paper)}
+.slots li>span{flex:none;width:30px;height:30px;border-radius:50%;background:var(--g2);color:#fff;display:grid;place-items:center;font-weight:900}
+.slots li .card{flex:1;font-size:16px;min-height:44px;padding:4px 8px;cursor:pointer}
+.slots li.good{border-color:var(--ok);border-style:solid;background:#effaf2}
+.slots li.badp{border-color:var(--bad);border-style:solid;background:#fff5f1}
+.flips{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr))}
+.flip{background:var(--g);color:#fff;min-height:120px;border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:12px;text-align:center;box-shadow:0 5px 0 #24433a;position:relative}
+.flip b{font-family:"Baloo Bhaijaan 2",sans-serif;font-size:21px}
+.flip .fn{position:absolute;top:8px;inset-inline-start:10px;font-size:14px;opacity:.8}
+.flip .fd{display:none;font-size:16px;font-weight:600;line-height:1.5}
+.flip.open{background:var(--paper);color:var(--ink);border:3px solid var(--g);box-shadow:0 4px 0 var(--g2)}
+.flip.open b{color:var(--g)}.flip.open .fd{display:block}
+.scene{background:var(--mint);border-radius:20px;padding:10px;margin-bottom:10px;display:flex;gap:12px;align-items:center}
+.scene svg{width:110px;height:auto;flex:none}
+.spk{background:var(--sand)!important;color:#3c2b1b!important}
+.top .spk{background:rgba(255,255,255,.2)!important;color:#fff!important}
+@media(max-width:560px){body{font-size:17px}.bins{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.bin{min-height:110px;padding:6px;border-radius:16px}.bh{flex-direction:column;font-size:17px;gap:2px;text-align:center}.bh svg{width:36px;height:36px}.pool{gap:6px;padding:8px}.pool .card{font-size:15px;padding:5px 9px;min-height:44px}.card svg{width:28px;height:28px}.bz .card{font-size:13px;padding:3px 6px}.bz .card svg{width:20px;height:20px}.qtext{font-size:19px}.match{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}.mi{font-size:16px;padding:8px 10px}.mi.l{font-size:19px}.top b{font-size:17px;flex-basis:100%}.diya{width:120px}}
+.ndl{transition:transform .9s cubic-bezier(.3,1.6,.5,1);transform:rotate(-70deg)}
+.scale{display:flex;justify-content:center;margin:-4px 0 6px}.scale svg{width:min(100%,340px);height:auto}
+.opt.task{flex-direction:column;text-align:center;justify-content:center;padding:14px}.opt.task svg{width:76px;height:76px}
+.team{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.kid{display:grid;grid-template-columns:64px minmax(0,1fr);gap:6px 12px;align-items:center;background:#fff;border:3px solid var(--g2);border-radius:20px;padding:10px}
+.kid>svg{width:64px;height:64px}.kid b{font-size:20px;color:var(--g);display:block}.kid small{font-size:15px;color:#4d5b54}
+.rl{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.rb{background:var(--mint);color:var(--g);font-weight:800;font-size:15px;padding:6px 4px;min-height:46px;border-radius:14px;border:2px solid transparent}
+.rb.on{background:var(--g);color:#fff}.rb.taken{opacity:.45}
+.kid.good{border-color:var(--ok);background:#effaf2}.kid.badp{border-color:var(--bad);background:#fff5f1}
+@media(max-width:420px){.rl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head><body>
+<main id="app" aria-live="polite"><p style="text-align:center;margin-top:30vh">جارٍ التحميل…</p></main>
+<noscript>يحتاج هذا النشاط إلى تفعيل JavaScript.</noscript>
+<script>window.ACT = (() => {
+const LENS = `<svg viewBox="0 0 120 100" aria-hidden="true"><rect x="8" y="58" width="104" height="34" rx="8" fill="#355C4D"/><path d="M18 66h84M18 84h84" stroke="#D5B99C" stroke-width="3"/><path d="M60 62l6 6-6 6-6-6z M60 80l4 4-4 4-4-4z" fill="#F5ECDD"/><circle cx="74" cy="34" r="22" fill="#e8f3ec" stroke="#7a5c3e" stroke-width="6"/><path d="M90 50l16 16" stroke="#7a5c3e" stroke-width="9" stroke-linecap="round"/><path d="M64 26a12 12 0 0 1 12-6" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></svg>`;
+const say = t => `${LENS}<div><b style="color:#355C4D">عدسة الإتقان</b><div>${t}</div></div>`;
+return {
+  title: 'رحلة في صلاتي',
+  lesson: 'الدرس الثاني: أركان الصلاة',
+  tagline: 'تعرّف أركان الصلاة، ورتّبها، وميّز القولي من الفعلي، واكتشف الخطأ وصحّحه.',
+  hello: 'هيا نسافر في رحلة صلاتي، ونتعرّف أركانها الأربعة عشر.',
+  steps: ['افتح بطاقات الأركان الأربع عشرة واقرأها.', 'أجب عن أسئلة الاختيار.', 'رتّب حركات الركعة.', 'ميّز الأركان القولية من الفعلية، ثم اكتشف الخطأ وصحّحه.'],
+  stages: [
+    { type: 'cards', title: 'بطاقات أركان صلاتي', say: 'المس كل بطاقة لتقرأ الركن ومعناه.', items: [
+      ['النية', 'أن أقصد بقلبي أداء الصلاة.'],
+      ['تكبيرة الإحرام', 'أقول: الله أكبر، للدخول في الصلاة.'],
+      ['القيام مع القدرة', 'أقف في صلاة الفرض إذا كنت قادرًا.'],
+      ['قراءة الفاتحة', 'أقرأ سورة الفاتحة.'],
+      ['الركوع', 'أنحني للركوع وأضع يديّ على ركبتيّ.'],
+      ['الاعتدال', 'أرفع رأسي من الركوع وأعتدل قائمًا.'],
+      ['السجود', 'أسجد لله تعالى على الأعضاء السبعة.'],
+      ['الجلوس بين السجدتين', 'أجلس بين السجدة الأولى والسجدة الثانية.'],
+      ['الطمأنينة', 'أستقر في أركان صلاتي دون عجلة.'],
+      ['الجلوس الأخير', 'أجلس في آخر صلاتي.'],
+      ['التشهد في الجلوس الأخير', 'أقرأ التشهد في الجلوس الأخير.'],
+      ['الصلاة على النبي ﷺ فيه', 'أصلي على النبي ﷺ في الجلوس الأخير.'],
+      ['التسليمة الأولى', 'أقول: السلام عليكم ورحمة الله، للخروج من الصلاة.'],
+      ['الترتيب', 'أؤدي أركان صلاتي وفق ترتيبها الصحيح.']
+    ], foot: 'أتذكّر: الطمأنينة والترتيب يُراعيان أثناء أداء الصلاة، وليسا حركتين منفصلتين.' },
+    { type: 'mcq', title: 'أسئلة الرحلة', shuffle: false, items: [
+      { q: 'كم عدد أركان الصلاة؟', opts: ['عشرة أركان', 'أربعة عشر ركنًا', 'سبعة أركان'], a: 1, why: 'عدد أركان الصلاة أربعة عشر ركنًا.' },
+      { q: 'أركان الصلاة هي الأمور الأساسية التي…', opts: ['لا تصح الصلاة بدونها', 'يمكن تركها متى شئنا', 'نفعلها بعد الصلاة'], a: 0, why: 'أركان الصلاة هي الأقوال والأفعال وغيرها من الأمور الأساسية التي لا تصح الصلاة بدونها.' },
+      { q: 'أين محلّ النية؟', opts: ['اللسان', 'القلب', 'اليدان'], a: 1, why: 'النية: أن أقصد بقلبي أداء الصلاة؛ فمحلها القلب.' },
+      { q: 'ماذا أقول للخروج من الصلاة؟', opts: ['الله أكبر', 'سبحان الله', 'السلام عليكم ورحمة الله'], a: 2, why: 'التسليمة الأولى: أقول السلام عليكم ورحمة الله، للخروج من الصلاة.' },
+      { q: 'قال رسول الله ﷺ: «صَلُّوا كَمَا …»', opts: ['رَأَيْتُمُونِي أُصَلِّي', 'تُحِبُّونَ', 'يُصَلِّي النَّاسُ'], a: 0, why: '«صَلُّوا كَمَا رَأَيْتُمُونِي أُصَلِّي». رواه البخاري.' }
+    ] },
+    { type: 'order', title: 'رتّب حركات الركعة', say: 'رتّب حركات الركعة كما في سجادة الإتقان.', items: ['القيام وتكبيرة الإحرام وقراءة الفاتحة', 'الركوع', 'الاعتدال', 'السجود الأول', 'الجلوس بين السجدتين', 'السجود الثاني'], why: 'تتكرر حركات الركعة بحسب عدد ركعات الصلاة، وأراعي الطمأنينة والترتيب.' },
+    { type: 'sort', title: 'قولي أم فعلي؟', say: 'ضع كل ركن في مكانه: ركن أؤديه بالقول، أو ركن أؤديه بحركات جسمي.',
+      bins: [{ name: 'أركان قولية', icon: '<svg viewBox="0 0 48 48"><rect width="48" height="48" rx="14" fill="#F5ECDD"/><path d="M10 12h28a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H22l-8 7v-7h-4a3 3 0 0 1-3-3V15a3 3 0 0 1 3-3z" fill="#355C4D"/></svg>' },
+             { name: 'أركان فعلية', icon: '<svg viewBox="0 0 48 48"><rect width="48" height="48" rx="14" fill="#E2E8D9"/><circle cx="24" cy="12" r="6" fill="#7a5c3e"/><path d="M24 19v13M14 25h20M24 32l-7 10M24 32l7 10" stroke="#355C4D" stroke-width="5" stroke-linecap="round"/></svg>' }],
+      items: [
+        { t: 'تكبيرة الإحرام', b: 0 }, { t: 'قراءة الفاتحة', b: 0 }, { t: 'التشهد الأخير', b: 0 }, { t: 'الصلاة على النبي ﷺ', b: 0 }, { t: 'التسليمة الأولى', b: 0 },
+        { t: 'القيام مع القدرة', b: 1 }, { t: 'الركوع', b: 1 }, { t: 'الاعتدال', b: 1 }, { t: 'السجود', b: 1 }, { t: 'الجلوس بين السجدتين', b: 1 }, { t: 'الجلوس الأخير', b: 1 }
+      ],
+      after: 'وهناك أركان أخرى أراعيها: النية (محلها القلب)، والطمأنينة، والترتيب.' },
+    { type: 'mcq', title: 'عدسة الإتقان: أكتشف وأصحّح', say: 'انظر بعدسة الإتقان: ما الخطأ؟ وكيف نصحّحه؟', shuffle: false, items: [
+      { scene: say('ركع سالم، ثم سجد مباشرة.'), q: 'ما الركن الذي لم يؤدّه سالم؟', opts: ['الاعتدال', 'تكبيرة الإحرام', 'الجلوس الأخير'], a: 0, why: 'التصحيح: يرفع رأسه من الركوع ويعتدل قائمًا قبل السجود.' },
+      { scene: say('أدّى حسن حركات صلاته بسرعة شديدة، دون أن يستقر فيها.'), q: 'ما الركن الذي لم يراعه حسن؟', opts: ['القيام', 'الطمأنينة', 'التسليمة الأولى'], a: 1, why: 'الطمأنينة: أستقر في أركان صلاتي دون عجلة.' },
+      { scene: say('سجد أحمد سجدتين متتاليتين دون أن يجلس بينهما.'), q: 'كيف يصحّح أحمد أداءه؟', opts: ['يسجد ثلاث سجدات', 'يجلس بعد السجدة الأولى قبل السجدة الثانية', 'يقف بين السجدتين'], a: 1, why: 'الجلوس بين السجدتين: يجلس بعد السجدة الأولى قبل أداء السجدة الثانية.' }
+    ] }
+  ],
+  endTitle: 'أتممت رحلة صلاتك!',
+  endNote: '«صَلُّوا كَمَا رَأَيْتُمُونِي أُصَلِّي»<br><small style="font-size:15px">رواه البخاري</small>',
+  endText: 'صلاتي بخشوع: أستشعر أن الله تعالى يعلم أقوالي وأفعالي؛ لذلك أحرص على إتقان صلاتي.'
+};
+})();
+</script>
+<script>{
+const A = window.ACT;
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const ar = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+
+/* ---------- ضياء: فانوس أخضر مزخرف، عينان وابتسامة ويدان صغيرتان، بلا أرجل ---------- */
+function diya(mood = 'happy', cls = '') {
+  const mouth = mood === 'think' ? '<path d="M88 132 q12 4 24 0" stroke="#2b2b2b" stroke-width="4" fill="none" stroke-linecap="round"/>'
+    : mood === 'cheer' ? '<path d="M82 126 q18 22 36 0 z" fill="#8a2f2f"/><path d="M90 133 q10 7 20 0" fill="#e77" />'
+    : '<path d="M84 128 q16 14 32 0" stroke="#2b2b2b" stroke-width="4.5" fill="none" stroke-linecap="round"/>';
+  const arms = mood === 'cheer'
+    ? '<path d="M50 120 q-22 -14 -26 -36" stroke="#355C4D" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="23" cy="82" r="8" fill="#2c4d40"/><path d="M150 120 q22 -14 26 -36" stroke="#355C4D" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="177" cy="82" r="8" fill="#2c4d40"/>'
+    : mood === 'think'
+    ? '<path d="M50 125 q-20 6 -24 22" stroke="#355C4D" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="26" cy="149" r="8" fill="#2c4d40"/><path d="M150 125 q14 -6 -2 -20" stroke="#355C4D" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="140" cy="104" r="8" fill="#2c4d40"/>'
+    : '<path d="M50 125 q-22 4 -28 20" stroke="#355C4D" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="22" cy="146" r="8" fill="#2c4d40"/><path d="M150 125 q22 4 28 20" stroke="#355C4D" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="178" cy="146" r="8" fill="#2c4d40"/>';
+  return `<svg class="diya ${cls}" viewBox="0 0 200 215" role="img" aria-label="ضياء، الفانوس المرشد">
+  <ellipse cx="100" cy="207" rx="46" ry="6" fill="#355C4D" opacity=".15"/>
+  <path d="M100 4 q14 0 14 14" stroke="#7a5c3e" stroke-width="5" fill="none"/><circle cx="100" cy="6" r="5" fill="#D5B99C"/>
+  <path d="M70 34 L130 34 L120 18 L80 18 Z" fill="#2c4d40"/><path d="M62 34 h76 v10 h-76z" fill="#D5B99C"/>
+  <path d="M58 44 Q50 110 60 170 L140 170 Q150 110 142 44 Z" fill="#355C4D"/>
+  <path d="M70 52 Q64 110 72 162 L128 162 Q136 110 130 52 Z" fill="#fff3c9"/>
+  <path d="M70 52 Q64 110 72 162 L128 162 Q136 110 130 52 Z" fill="url(#gl)"/>
+  <g stroke="#A9C5B1" stroke-width="2.2" fill="none" opacity=".9"><path d="M100 56 l8 10 -8 10 -8 -10z"/><path d="M100 146 l8 8 -8 8 -8 -8z"/><path d="M76 60 q24 14 48 0"/><path d="M76 156 q24 -12 48 0"/></g>
+  <path d="M60 170 h80 l-8 14 h-64z" fill="#D5B99C"/><path d="M72 184 h56 v8 h-56z" fill="#2c4d40"/>
+  ${arms}
+  <ellipse cx="86" cy="104" rx="9" ry="11" fill="#2b2b2b"/><ellipse cx="114" cy="104" rx="9" ry="11" fill="#2b2b2b"/>
+  <circle cx="89" cy="100" r="3.5" fill="#fff"/><circle cx="117" cy="100" r="3.5" fill="#fff"/>
+  <circle cx="76" cy="120" r="6" fill="#f2a9a0" opacity=".7"/><circle cx="124" cy="120" r="6" fill="#f2a9a0" opacity=".7"/>
+  ${mouth}
+  <defs><radialGradient id="gl" cx=".5" cy=".45" r=".6"><stop offset="0" stop-color="#fff8dc" stop-opacity=".2"/><stop offset="1" stop-color="#f4d58a" stop-opacity=".55"/></radialGradient></defs>
+</svg>`;
+}
+const star = on => `<svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z" fill="${on ? '#e0a43a' : '#E2E8D9'}" stroke="${on ? '#b87d1e' : '#A9C5B1'}" stroke-width="1.2"/></svg>`;
+const ICON = {
+  speak: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>',
+  sound: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>',
+  mute: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/><path d="M3 3l18 18"/></svg>',
+  home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>',
+  star: '<svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z" fill="#e0a43a"/></svg>'
+};
+
+/* ---------- صوت: مؤثرات بسيطة + نطق الجهاز (إن توفر صوت عربي) ---------- */
+let soundOn = true, actx = null, arVoice = null;
+function tone(seq) {
+  if (!soundOn) return;
+  try {
+    actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+    let t = actx.currentTime;
+    for (const [f, d] of seq) {
+      const o = actx.createOscillator(), g = actx.createGain();
+      o.type = 'sine'; o.frequency.value = f; g.gain.setValueAtTime(.0001, t);
+      g.gain.exponentialRampToValueAtTime(.18, t + .02); g.gain.exponentialRampToValueAtTime(.0001, t + d);
+      o.connect(g).connect(actx.destination); o.start(t); o.stop(t + d + .02); t += d * .8;
+    }
+  } catch (e) {}
+}
+const sfx = { ok: () => tone([[660,.14],[880,.22]]), no: () => tone([[300,.22],[240,.28]]), win: () => tone([[523,.15],[659,.15],[784,.15],[1047,.35]]), tap: () => tone([[520,.06]]) };
+function pickVoice() {
+  try { const v = speechSynthesis.getVoices(); arVoice = v.find(x => /^ar/i.test(x.lang)) || null; } catch (e) { arVoice = null; }
+  document.querySelectorAll('.spk').forEach(b => b.hidden = !arVoice);
+}
+try { if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; } } catch (e) {}
+function speak(text) {
+  if (!arVoice || !soundOn) return;
+  try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.voice = arVoice; u.lang = arVoice.lang; u.rate = .85; speechSynthesis.speak(u); } catch (e) {}
+}
+const spkBtn = text => `<button class="ib spk alt2" type="button" data-say="${esc(text)}" ${arVoice ? '' : 'hidden'} aria-label="استمع">${ICON.speak}<span>استمع</span></button>`;
+
+/* ---------- الحالة ---------- */
+const S = { score: 0, total: 0, stage: 0 };
+A.stages.forEach(s => S.total += (s.points ? s.points() : 0));
+const app = $('#app');
+
+function top() {
+  return `<div class="top"><b>${esc(A.title)}</b><span class="chip">${esc(A.lesson)}</span>
+  <span class="chip" aria-live="polite">${ICON.star.replace('<svg','<svg width="16" height="16" style="vertical-align:-3px"')} <span id="sc">${ar(S.score)}</span> / ${ar(S.total)}</span>
+  <button class="ib" id="snd" type="button" aria-label="الصوت">${soundOn ? ICON.sound : ICON.mute}</button>
+  <button class="ib" id="hm" type="button" aria-label="البداية">${ICON.home}</button></div>
+  <div class="bar" role="progressbar" aria-label="التقدم"><i id="pg" style="width:${Math.round(100 * S.stage / A.stages.length)}%"></i></div>`;
+}
+function addScore(n = 1) { S.score += n; const e = $('#sc'); if (e) { e.textContent = ar(S.score); e.parentElement.classList.remove('pop'); void e.offsetWidth; e.parentElement.classList.add('pop'); } }
+function setProgress(frac) { const e = $('#pg'); if (e) e.style.width = Math.round(100 * (S.stage + frac) / A.stages.length) + '%'; }
+
+/* ---------- شاشة البداية ---------- */
+function splash() {
+  S.score = 0; S.stage = 0; if (A.reset) A.reset();
+  app.innerHTML = `<div class="splash"><div class="panel">
+    ${diya('cheer', 'bob')}
+    <h1>${esc(A.title)}</h1>
+    <div class="lesson">${esc(A.lesson)}</div>
+    <p style="margin:0 0 18px;font-size:19px">${esc(A.tagline)}</p>
+    <button class="btn" id="go" type="button">ابدأ النشاط</button>
+    <p class="note">التربية الإسلامية · الصف الثالث الابتدائي · الحقيبة التعليمية «بَصَائِر»</p>
+  </div></div>`;
+  $('#go').onclick = () => { sfx.tap(); intro(); };
+}
+function intro() {
+  const all = A.steps.join('، ');
+  app.innerHTML = `<div class="splash"><div class="panel" style="text-align:start">
+    <div class="say">${diya('happy', 'sm')}<div class="bubble">مرحبًا، أنا ضياء! ${esc(A.hello)}</div></div>
+    <h2 style="color:var(--g);font-size:26px">كيف ألعب؟</h2>
+    <ol class="steps">${A.steps.map((s, i) => `<li><span>${ar(i + 1)}</span><div>${esc(s)}</div></li>`).join('')}</ol>
+    <div class="row">${spkBtn('مرحبًا، أنا ضياء! ' + A.hello + ' ' + all)}<button class="btn" id="go" type="button">هيا نبدأ</button></div>
+  </div></div>`;
+  $('#go').onclick = () => { sfx.tap(); speechStop(); runStage(); };
+}
+function speechStop() { try { speechSynthesis.cancel(); } catch (e) {} }
+
+/* ---------- لوحة التغذية الراجعة ---------- */
+function feedback(good, title, text, next, label = 'التالي') {
+  (good ? sfx.ok : sfx.no)();
+  const d = document.createElement('div');
+  d.className = 'fb ' + (good ? 'good' : 'bad');
+  d.setAttribute('role', 'status');
+  d.innerHTML = `<div class="panel">${diya(good ? 'cheer' : 'think', 'sm')}<div class="t"><h3>${esc(title)}</h3><p>${text}</p></div><button class="btn" type="button">${esc(label)}</button></div>`;
+  document.body.appendChild(d);
+  const b = d.querySelector('button'); b.focus({ preventScroll: true });
+  b.onclick = () => { d.remove(); sfx.tap(); next(); };
+}
+const GOOD = ['أحسنت!', 'رائع!', 'إجابة صحيحة!', 'ممتاز!', 'بارك الله فيك!'];
+const BAD = ['حاول أن تتذكر', 'لا بأس، نتعلّم معًا', 'قريب! انتبه هنا'];
+const pick = a => a[Math.floor(Math.random() * a.length)];
+
+/* ---------- تشغيل المراحل ---------- */
+function runStage() {
+  if (S.stage >= A.stages.length) return finish();
+  const st = A.stages[S.stage];
+  app.innerHTML = top() + `<div class="panel" id="stage"></div>`;
+  bindTop();
+  const box = $('#stage');
+  box.insertAdjacentHTML('beforeend', `<div class="stagehead"><h2>${esc(st.title)}</h2>${A.stages.length > 1 ? `<span class="tag">المرحلة ${ar(S.stage + 1)} من ${ar(A.stages.length)}</span>` : ''}</div>`);
+  if (st.say) box.insertAdjacentHTML('beforeend', `<div class="say">${diya('happy', 'sm')}<div class="bubble">${esc(st.say)}</div>${spkBtn(st.say)}</div>`);
+  const done = () => { S.stage++; runStage(); };
+  (TYPES[st.type] || st.run)(st, box, done);
+  bindSpeak();
+}
+function bindTop() {
+  $('#snd').onclick = () => { soundOn = !soundOn; $('#snd').innerHTML = soundOn ? ICON.sound : ICON.mute; if (!soundOn) speechStop(); };
+  $('#hm').onclick = () => { speechStop(); document.querySelectorAll('.fb').forEach(x => x.remove()); splash(); };
+}
+function bindSpeak() { document.querySelectorAll('[data-say]').forEach(b => b.onclick = () => speak(b.dataset.say)); }
+document.addEventListener('click', e => { const b = e.target.closest('[data-say]'); if (b && !b.onclick) speak(b.dataset.say); });
+
+/* ---------- الأنواع ---------- */
+const TYPES = {};
+/* اختيار من متعدد */
+TYPES.mcq = (st, box, done) => {
+  const qs = st.shuffle === false ? st.items : shuffle(st.items);
+  let i = 0;
+  const wrap = document.createElement('div'); box.appendChild(wrap);
+  const show = () => {
+    if (i >= qs.length) return done();
+    setProgress(i / qs.length);
+    const q = qs[i], opts = q.keep ? q.opts.map((t, k) => [t, k]) : shuffle(q.opts.map((t, k) => [t, k]));
+    wrap.innerHTML = `${q.scene ? `<div class="scene">${q.scene}</div>` : ''}<p class="qtext">${q.n === false ? '' : `<span class="tag">${ar(i + 1)} / ${ar(qs.length)}</span> `}${esc(q.q)}</p>
+      <div class="opts">${opts.map(([t, k], j) => `<button class="opt" type="button" data-k="${k}"><span class="k">${'أبجد'[j] || ar(j + 1)}</span><span>${esc(t)}</span></button>`).join('')}</div>`;
+    wrap.querySelectorAll('.opt').forEach(b => b.onclick = () => {
+      const k = +b.dataset.k, ok = k === q.a;
+      wrap.querySelectorAll('.opt').forEach(x => { x.disabled = true; if (+x.dataset.k === q.a) x.classList.add('ok'); });
+      if (!ok) b.classList.add('no', 'shake'); else addScore();
+      const nd = wrap.querySelector('.ndl'); if (nd) nd.style.transform = ok ? 'rotate(0deg)' : 'rotate(150deg)';
+      feedback(ok, ok ? pick(GOOD) : pick(BAD), (ok ? '' : `الإجابة الصحيحة: <b>${esc(q.opts[q.a])}</b>. `) + esc(q.why || ''), () => { i++; show(); });
+    });
+  };
+  show();
+};
+TYPES.mcq.points = st => st.items.length;
+
+/* تصنيف بالسحب أو باللمس */
+TYPES.sort = (st, box, done) => {
+  const items = shuffle(st.items);
+  if (st.pre) box.insertAdjacentHTML('beforeend', st.pre);
+  box.insertAdjacentHTML('beforeend', `<p class="note" style="margin:0 0 8px">اسحب البطاقة إلى مكانها، أو المسها ثم المس المكان المناسب.</p>
+    <div class="pool" id="pool"></div><div class="bins" id="bins">${st.bins.map((b, k) => `<div class="bin" tabindex="0" role="button" data-b="${k}" aria-label="${esc(b.name)}"><div class="bh">${b.icon || ''}<span>${esc(b.name)}</span></div><div class="bz"></div></div>`).join('')}</div>`);
+  const pool = $('#pool', box);
+  items.forEach((it, n) => pool.insertAdjacentHTML('beforeend', `<div class="card" tabindex="0" role="button" data-i="${st.items.indexOf(it)}">${it.icon || ''}<span>${esc(it.t)}</span></div>`));
+  let sel = null, left = items.length;
+  const place = (card, binIdx) => {
+    const it = st.items[+card.dataset.i], ok = it.b === binIdx;
+    const target = box.querySelector(`.bin[data-b="${it.b}"] .bz`);
+    card.classList.remove('sel'); card.classList.add(ok ? 'good' : 'fixed'); card.removeAttribute('tabindex'); card.style.cssText = '';
+    target.appendChild(card); sel = null; left--;
+    if (ok) addScore();
+    if (st.onPlace) st.onPlace(box, it, ok);
+    setProgress((items.length - left) / items.length);
+    const tail = left ? () => {} : () => { st.after ? feedback(true, 'انتهى التصنيف!', st.after, done, 'أكمل') : done(); };
+    const why = it.why ? ' ' + esc(it.why) : '';
+    if (ok) { sfx.ok(); card.classList.add('pop'); if (!left) setTimeout(tail, 450); }
+    else feedback(false, pick(BAD), `«${esc(it.t)}» مكانها: <b>${esc(st.bins[it.b].name)}</b>.${why}`, tail, left ? 'متابعة' : 'أكمل');
+  };
+  const choose = c => { if (c.classList.contains('good') || c.classList.contains('fixed')) return; box.querySelectorAll('.card.sel').forEach(x => x.classList.remove('sel')); sel = c; c.classList.add('sel'); sfx.tap(); };
+  box.querySelectorAll('.bin').forEach(b => { b.onclick = () => sel && place(sel, +b.dataset.b); b.onkeydown = e => { if ((e.key === 'Enter' || e.key === ' ') && sel) { e.preventDefault(); place(sel, +b.dataset.b); } }; });
+  box.querySelectorAll('.card').forEach(c => {
+    c.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); choose(c); } };
+    c.addEventListener('pointerdown', e => {
+      if (c.classList.contains('good') || c.classList.contains('fixed')) return;
+      e.preventDefault(); choose(c);
+      const r = c.getBoundingClientRect(), ox = e.clientX - r.left, oy = e.clientY - r.top, sx = e.clientX, sy = e.clientY;
+      let moved = false;
+      c.setPointerCapture(e.pointerId);
+      const mv = ev => {
+        if (!moved && Math.hypot(ev.clientX - sx, ev.clientY - sy) < 8) return;
+        if (!moved) { moved = true; c.style.width = r.width + 'px'; c.classList.add('drag'); }
+        c.style.left = (ev.clientX - ox) + 'px'; c.style.top = (ev.clientY - oy) + 'px';
+        box.querySelectorAll('.bin').forEach(b => { const q = b.getBoundingClientRect(); b.classList.toggle('hov', ev.clientX > q.left && ev.clientX < q.right && ev.clientY > q.top && ev.clientY < q.bottom); });
+      };
+      const up = ev => {
+        c.removeEventListener('pointermove', mv); c.removeEventListener('pointerup', up); c.removeEventListener('pointercancel', up);
+        box.querySelectorAll('.bin').forEach(b => b.classList.remove('hov'));
+        if (!moved) return;
+        c.classList.remove('drag'); c.style.cssText = '';
+        const hit = [...box.querySelectorAll('.bin')].find(b => { const q = b.getBoundingClientRect(); return ev.clientX > q.left && ev.clientX < q.right && ev.clientY > q.top && ev.clientY < q.bottom; });
+        if (hit) place(c, +hit.dataset.b);
+      };
+      c.addEventListener('pointermove', mv); c.addEventListener('pointerup', up); c.addEventListener('pointercancel', up);
+    });
+  });
+};
+TYPES.sort.points = st => st.items.length;
+
+/* توصيل كلمة بمعناها */
+TYPES.match = (st, box, done) => {
+  const L = shuffle(st.pairs.map((p, i) => [p[0], i])), R = shuffle(st.pairs.map((p, i) => [p[1], i]));
+  box.insertAdjacentHTML('beforeend', `<p class="note" style="margin:0 0 8px">المس الكلمة، ثم المس معناها.</p><div class="match"><div class="mc">${L.map(([t, i]) => `<button class="mi l" type="button" data-i="${i}">${esc(t)}</button>`).join('')}</div><div class="mc">${R.map(([t, i]) => `<button class="mi r" type="button" data-i="${i}">${esc(t)}</button>`).join('')}</div></div>`);
+  let sel = null, left = st.pairs.length; const miss = new Set();
+  box.querySelectorAll('.mi.l').forEach(b => b.onclick = () => { if (b.disabled) return; box.querySelectorAll('.mi.l').forEach(x => x.classList.remove('sel')); b.classList.add('sel'); sel = b; sfx.tap(); });
+  box.querySelectorAll('.mi.r').forEach(b => b.onclick = () => {
+    if (!sel || b.disabled) return;
+    const i = +sel.dataset.i;
+    if (+b.dataset.i === i) {
+      [sel, b].forEach(x => { x.disabled = true; x.classList.remove('sel'); x.classList.add('done', 'pop'); x.style.setProperty('--h', (i * 47) % 360); });
+      b.insertAdjacentHTML('afterbegin', `<span class="pin">${esc(st.pairs[i][0])}</span>`);
+      if (!miss.has(i)) addScore();
+      sfx.ok(); sel = null; left--; setProgress(1 - left / st.pairs.length);
+      if (!left) setTimeout(() => feedback(true, 'أحسنت! وصّلت كل الكلمات', st.after || 'تعرّفت معاني الكلمات.', done, 'أكمل'), 400);
+    } else {
+      miss.add(i); b.classList.add('no', 'shake'); sfx.no();
+      setTimeout(() => b.classList.remove('no', 'shake'), 600);
+    }
+  });
+};
+TYPES.match.points = st => st.pairs.length;
+
+/* ترتيب */
+TYPES.order = (st, box, done) => {
+  const items = shuffle(st.items.map((t, i) => [t, i]));
+  box.insertAdjacentHTML('beforeend', `<p class="note" style="margin:0 0 8px">المس البطاقات بالترتيب الصحيح. للتراجع المس بطاقة في الصف العلوي.</p><ol class="slots" id="slots">${st.items.map((_, i) => `<li data-s="${i}"><span>${ar(i + 1)}</span></li>`).join('')}</ol>
+    <div class="pool">${items.map(([t, i]) => `<button class="card" type="button" data-i="${i}">${esc(t)}</button>`).join('')}</div>
+    <div class="row" style="margin-top:14px"><button class="btn" id="chk" type="button" disabled>تحقّق من الترتيب</button></div>`);
+  const seq = [];
+  const draw = () => {
+    box.querySelectorAll('#slots li').forEach((li, k) => { const v = seq[k]; li.innerHTML = `<span>${ar(k + 1)}</span>${v != null ? `<button class="card in" type="button" data-k="${k}">${esc(st.items[v])}</button>` : ''}`; });
+    box.querySelectorAll('.pool .card').forEach(c => c.hidden = seq.includes(+c.dataset.i));
+    box.querySelectorAll('#slots .card').forEach(c => c.onclick = () => { seq.splice(+c.dataset.k, 1); sfx.tap(); draw(); });
+    $('#chk', box).disabled = seq.length !== st.items.length;
+  };
+  box.querySelectorAll('.pool .card').forEach(c => c.onclick = () => { seq.push(+c.dataset.i); sfx.tap(); draw(); });
+  $('#chk', box).onclick = () => {
+    let right = 0; seq.forEach((v, k) => { if (v === k) right++; });
+    addScore(right);
+    const ok = right === st.items.length;
+    box.querySelectorAll('#slots li').forEach((li, k) => li.classList.add(seq[k] === k ? 'good' : 'badp'));
+    $('#chk', box).disabled = true; box.querySelectorAll('#slots .card').forEach(c => c.onclick = null);
+    feedback(ok, ok ? 'ترتيب صحيح تمامًا!' : `رتّبت ${ar(right)} من ${ar(st.items.length)} في مكانها`,
+      (ok ? '' : 'الترتيب الصحيح: ' + st.items.map((t, i) => `${ar(i + 1)}) ${esc(t)}`).join(' ← ') + '. ') + esc(st.why || ''), done, 'أكمل');
+  };
+  draw();
+};
+TYPES.order.points = st => st.items.length;
+
+/* بطاقات تعلّم تُقلب */
+TYPES.cards = (st, box, done) => {
+  box.insertAdjacentHTML('beforeend', `<div class="flips">${st.items.map((c, i) => `<button class="flip" type="button" aria-expanded="false" data-i="${i}"><span class="fn">${ar(i + 1)}</span><b>${esc(c[0])}</b><span class="fd">${esc(c[1])}</span></button>`).join('')}</div>
+    ${st.foot ? `<p class="note" style="font-size:16px">${esc(st.foot)}</p>` : ''}
+    <div class="row" style="margin-top:12px"><span id="cnt" class="tag"></span><button class="btn" id="nx" type="button" disabled>انتقل إلى التحدي</button></div>`);
+  const seen = new Set();
+  const upd = () => { $('#cnt', box).textContent = `فتحت ${ar(seen.size)} من ${ar(st.items.length)}`; $('#nx', box).disabled = seen.size < st.items.length; setProgress(seen.size / st.items.length); };
+  box.querySelectorAll('.flip').forEach(b => b.onclick = () => { b.classList.toggle('open'); b.setAttribute('aria-expanded', b.classList.contains('open')); seen.add(+b.dataset.i); sfx.tap(); upd(); speak(st.items[+b.dataset.i].join('. ')); });
+  $('#nx', box).onclick = () => { sfx.tap(); done(); };
+  upd();
+};
+TYPES.cards.points = () => 0;
+
+/* ---------- النهاية ---------- */
+function finish() {
+  speechStop();
+  const p = S.total ? S.score / S.total : 1, n = p >= .85 ? 3 : p >= .55 ? 2 : 1;
+  const msg = n === 3 ? 'عمل رائع! أنت مستكشف مُتقن.' : n === 2 ? 'أحسنت! تعلّمت الكثير، وتستطيع أن تحاول مرة أخرى لتجمع كل النجوم.' : 'بداية جميلة! كل محاولة تُعلّمك شيئًا جديدًا، هيا نحاول معًا مرة أخرى.';
+  sfx.win();
+  app.innerHTML = `<div class="end"><div class="panel">${diya('cheer', 'bob')}
+    <h2 style="color:var(--g);font-size:32px;margin-top:6px">${esc(A.endTitle || 'أتممت النشاط!')}</h2>
+    <div class="stars">${[0, 1, 2].map(k => star(k < n)).join('')}</div>
+    <div class="big">${ar(S.score)} / ${ar(S.total)}</div>
+    <p style="font-size:19px;font-weight:700">${msg}</p>
+    ${A.endNote ? `<div class="verse">${A.endNote}</div>` : ''}
+    ${A.endText ? `<p>${esc(A.endText)}</p>` : ''}
+    <div class="row" style="margin-top:14px"><button class="btn" id="again" type="button">أعد النشاط</button><button class="btn alt" id="home" type="button">صفحة البداية</button></div>
+    ${A.links || ''}
+  </div></div>`;
+  $('#again').onclick = () => { S.score = 0; S.stage = 0; if (A.reset) A.reset(); sfx.tap(); runStage(); };
+  $('#home').onclick = () => { sfx.tap(); splash(); };
+}
+
+window.ENGINE = { S, $, esc, ar, shuffle, diya, feedback, addScore, setProgress, sfx, speak, pick, GOOD, BAD, spkBtn };
+S.total = A.stages.reduce((t, s) => t + (s.pts != null ? s.pts : TYPES[s.type] && TYPES[s.type].points ? TYPES[s.type].points(s) : 0), 0);
+splash();
+}
+</script>
+</body></html>
